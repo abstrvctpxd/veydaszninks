@@ -1,0 +1,6 @@
+Django
+psycopg2-binary
+Gunicorn
+WhiteNoise
+Django-REST-Framework
+django-environ
