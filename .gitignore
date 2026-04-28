@@ -1,0 +1,16 @@
+# Python virtual environment
+venv/
+
+# Environment files
+.env
+.env.local
+.env.prod
+
+# Database files
+*.sqlite3
+*.db
+
+# Other sensitive files
+*.log
+*.secrets.json
+.DS_Store
